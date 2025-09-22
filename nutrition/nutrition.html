@@ -9,35 +9,42 @@
 </head>
 <body>
 
-    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <div class="app-wrapper">
+        <!-- Botón menú para móvil -->
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
 
-    <aside class="sidebar">
-        <h2>💪 FitLife</h2>
-        <nav>
-            <ul>
-                <li><a href="../nutrition/nutrition.html">🍎 <span>Nutrición</span></a></li>
-                <li><a href="../routines/routines.html">🏋️ <span>Rutinas</span></a></li>
-                <li><a href="../progress/progress.html">📊 <span>Progreso</span></a></li>
-                <li><a href="../settings/settings.html">⚙️ <span>Configuración</span></a></li>
-                <li><a href="../index/index.html" class="logout">🚪 <span>Cerrar Sesión</span></a></li>
-            </ul>
-        </nav>
-    </aside>
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>💪 FitLife</h2>
+            <nav>
+                <ul>
+                    <li><a href="../nutrition/nutrition.html" class="active">🍎 <span>Nutrición</span></a></li>
+                    <li><a href="../routines/routines.html">🏋️ <span>Rutinas</span></a></li>
+                    <li><a href="../progress/progress.html">📊 <span>Progreso</span></a></li>
+                    <li><a href="../music/music.html">🎶 <span>Música</span></a></li>
+                    <li><a href="../settings/settings.html">⚙️ <span>Configuración</span></a></li>
+                    <li><a href="../index/index.html" class="logout">🚪 <span>Cerrar Sesión</span></a></li>
+                </ul>
+            </nav>
+        </aside>
 
-    <div class="overlay" onclick="toggleMenu()"></div>
+        <!-- Overlay -->
+        <div class="overlay" onclick="toggleMenu()"></div>
 
-    <main class="content">
-        <header>
-            <h1>🍎 Tu Plan Nutricional</h1>
-        </header>
+        <!-- Contenido principal -->
+        <main class="content">
+            <header>
+                <h1>🍎 Tu Plan Nutricional</h1>
+            </header>
 
-        <section class="card">
-            <h2>Menú del Día</h2>
-            <ul id="daily-menu"></ul>
-        </section>
-    </main>
+            <section class="card">
+                <h2>Menú del Día</h2>
+                <ul id="daily-menu"></ul>
+            </section>
+        </main>
+    </div>
 
-    <script src="nutrition.js"></script>
     <script src="../layout/layout.js"></script>
+    <script src="nutrition.js"></script>
 </body>
 </html>

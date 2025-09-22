@@ -1,5 +1,5 @@
 function showForm(formId, event) {
-  event.preventDefault(); // Evita el comportamiento por defecto del evento
+  event.preventDefault();
   document.querySelectorAll("form").forEach(f => f.classList.remove("active"));
   document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
 
@@ -7,8 +7,9 @@ function showForm(formId, event) {
   event.target.classList.add("active");
 }
 
+// Registro
 document.getElementById('register').addEventListener('submit', function(event) {
-  event.preventDefault(); // Evita que la página se recargue
+  event.preventDefault();
 
   const form = event.target;
   const name = form.querySelector('input[placeholder="Nombre completo"]').value;
@@ -22,21 +23,21 @@ document.getElementById('register').addEventListener('submit', function(event) {
     return;
   }
 
-  // Guarda los datos del usuario en localStorage
   const user = { name, email, password, medical, goal };
   localStorage.setItem('currentUser', JSON.stringify(user));
 
   alert("¡Registro exitoso! Ahora inicia sesión.");
-  
-  // Cambia a la pestaña de login
+
+  // Cambiar a pestaña login
   document.getElementById('login').classList.add('active');
   document.getElementById('register').classList.remove("active");
   document.querySelector('.tab[onclick*="login"]').classList.add('active');
   document.querySelector('.tab[onclick*="register"]').classList.remove('active');
 });
 
+// Login
 document.getElementById('login').addEventListener('submit', function(event) {
-  event.preventDefault(); // Evita que la página se recargue
+  event.preventDefault();
 
   const form = event.target;
   const emailInput = form.querySelector('input[type="email"]').value;
@@ -45,7 +46,6 @@ document.getElementById('login').addEventListener('submit', function(event) {
   const storedUser = JSON.parse(localStorage.getItem('currentUser'));
 
   if (storedUser && storedUser.email === emailInput && storedUser.password === passwordInput) {
-    // Redirige al usuario al módulo de nutrición
     window.location.href = '../nutrition/nutrition.html';
   } else {
     alert("Credenciales incorrectas. Inténtalo de nuevo.");

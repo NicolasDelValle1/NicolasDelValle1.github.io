@@ -1,9 +1,11 @@
-function toggleMenu() {
-    const sidebar = document.querySelector(".sidebar");
-    const overlay = document.querySelector(".overlay");
-    const content = document.querySelector(".content");
 
-    sidebar.classList.toggle("active");
-    overlay.classList.toggle("active");
-    content.classList.toggle("sidebar-active");
+
+function toggleMenu() {
+  document.querySelector('.sidebar').classList.toggle('active');
+  document.querySelector('.overlay').classList.toggle('active');
 }
+
+document.querySelector('.overlay').addEventListener('click', () => {
+  document.querySelector('.sidebar').classList.remove('active');
+  document.querySelector('.overlay').classList.remove('active');
+});

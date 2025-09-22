@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Música</title>
+  <link rel="stylesheet" href="../layout/layout.css">
+  <link rel="stylesheet" href="music.css">
+</head>
+<body>
+  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+  <aside class="sidebar">
+    <h2>💪 FitLife</h2>
+    <nav>
+      <ul>
+        <li><a href="../nutrition/nutrition.html">🍎 <span>Nutrición</span></a></li>
+        <li><a href="../routines/routines.html">🏋️ <span>Rutinas</span></a></li>
+        <li><a href="../progress/progress.html">📊 <span>Progreso</span></a></li>
+        <li><a href="../music/music.html">🎶 <span>Música</span></a></li>
+        <li><a href="../settings/settings.html">⚙️ <span>Configuración</span></a></li>
+        <li><a href="../index/index.html" class="logout">🚪 <span>Cerrar Sesión</span></a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <div class="overlay" onclick="toggleMenu()"></div>
+
+  <main class="content">
+    <header>
+      <h1 id="motivational-text"></h1>
+      <h2 id="welcomeUser"></h2>
+    </header>
+
+    <section class="card playlist-card" id="playlist-card">
+      <div id="playlistContainer"></div>
+
+      <!-- Ecualizador -->
+      <div class="equalizer">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>🎧 Descubre más</h2>
+      <p>Si quieres explorar nueva música para entrenar, visita 
+        <a href="https://open.spotify.com/genre/workout-page" target="_blank">Spotify Workout</a>.
+      </p>
+    </section>
+  </main>
+
+  <script src="music.js"></script>
+  <script src="../layout/layout.js"></script>
+</body>
+</html>
